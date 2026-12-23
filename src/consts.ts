@@ -10,7 +10,7 @@ export const SITE: Site = {
 
 export const HOME: Metadata = {
   TITLE: "Home",
-  DESCRIPTION: "Astro Nano is a minimal and lightweight blog and portfolio.",
+  DESCRIPTION: "Enzo Mercado, analytics engineer in Manila. Notes on life, work, and whatever else I'm into.",
 };
 
 export const BLOG: Metadata = {
