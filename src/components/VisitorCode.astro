@@ -1,0 +1,19 @@
+---
+import { SITE } from "@consts";
+
+const keyword = "text-purple-700 dark:text-purple-300";
+const string = "text-green-700 dark:text-green-300";
+const link = "text-blue-700 dark:text-blue-300 underline underline-offset-4 decoration-dotted hover:decoration-solid";
+---
+
+<div class="overflow-x-auto rounded-lg border border-black/15 dark:border-white/20 bg-black/5 dark:bg-white/5 p-4 font-mono text-sm leading-7 whitespace-nowrap text-black dark:text-white">
+  <div><span class={keyword}>match</span> you.looking_for:</div>
+  <div class="pl-8"><span class={keyword}>case</span> <span class={string}>"something to read"</span>:</div>
+  <div class="pl-16">checkout(<a href="/blog" class={link}>blog</a>)</div>
+  <div class="pl-8"><span class={keyword}>case</span> <span class={string}>"my experience"</span>:</div>
+  <div class="pl-16">checkout(<a href="/work" class={link}>work</a>)</div>
+  <div class="pl-8"><span class={keyword}>case</span> <span class={string}>"a chat"</span>:</div>
+  <div class="pl-16">email(<a href={`mailto:${SITE.EMAIL}`} class={link}>"{SITE.EMAIL}"</a>)</div>
+  <div class="pl-8"><span class={keyword}>case</span> _:</div>
+  <div class="pl-16">feel_free_to(<span class={string}>"look around"</span>)</div>
+</div>
