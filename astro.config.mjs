@@ -4,6 +4,6 @@ import sitemap from "@astrojs/sitemap";
 import tailwind from "@astrojs/tailwind";
 
 export default defineConfig({
-  site: "https://enzorooo.github.io",
+  site: "https://enzomerc.com",
   integrations: [mdx(), sitemap(), tailwind()],
 });
