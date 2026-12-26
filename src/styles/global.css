@@ -71,3 +71,8 @@ html #back-to-top {
 html.scrolled #back-to-top {
   @apply opacity-100 pointer-events-auto;
 }
+
+article blockquote p:first-of-type::before,
+article blockquote p:last-of-type::after {
+  content: none;
+}
